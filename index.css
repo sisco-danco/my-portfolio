@@ -1,0 +1,63 @@
+/* Home page specific styling */
+h3 {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.bio-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 40px 0;
+    padding: 20px;
+    background-color: #;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.bio-section img {
+    border-radius: 10px;
+    border: 3px solid #333;
+}
+
+.bio-text h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.bio-text p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.cards-container {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    background-color: rgb(138, 194, 236);
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #333;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.card ul li {
+    margin-bottom: 8px;
+    color: #555;
+}
